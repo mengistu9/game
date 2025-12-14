@@ -1,0 +1,47 @@
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  padding: 20px;
+  background-color: blue;
+}
+
+.board {
+  display: grid;
+  grid-template-columns: repeat(3, 80px);
+  grid-gap: 5px;
+  justify-content: center;
+  margin-top: 20px;
+  background-color: blue;
+}
+
+.cell button {
+  width: 80px;
+  height: 80px;
+  font-size: 32px;
+  cursor: pointer;
+  background-color: brown;
+}
+
+.turn {
+  margin-top: 10px;
+  font-weight: bold;
+  font-size: 18px;
+}
+
+.result {
+  margin-top: 15px;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+#player-inputs input {
+  margin: 5px;
+  padding: 5px;
+  
+}
+
+button {
+  cursor: pointer;
+  padding: 5px 10px;
+  margin-top: 10px;
+}
